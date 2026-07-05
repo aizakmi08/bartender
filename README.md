@@ -1,5 +1,7 @@
 # Bartender Demo
 
+[![CI](https://github.com/aizakmi08/bartender/actions/workflows/ci.yml/badge.svg)](https://github.com/aizakmi08/bartender/actions/workflows/ci.yml)
+
 A Next.js + Tailwind CSS application for a private event bartender booking service.
 
 ## Features
@@ -35,3 +37,9 @@ A Next.js + Tailwind CSS application for a private event bartender booking servi
 - Tailwind CSS
 - date-fns
 - Lucide React Icons
+
+## Quality Signals
+
+- CI runs linting and production build on pushes and pull requests.
+- `CONTRIBUTING.md` documents the expected validation path for UI, booking, and data changes.
+- `SECURITY.md` captures expectations around booking data, notification credentials, and server-side validation.
