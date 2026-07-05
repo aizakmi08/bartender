@@ -66,8 +66,8 @@ export function BookingForm({ date: initialDate, onSuccess }: BookingFormProps) 
 
       onSuccess();
       setFormData({ name: '', email: '', phone: '', guests: '', startTime: '', endTime: '', notes: '' });
-    } catch (err: any) {
-      setError(err.message);
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : 'Failed to book');
     } finally {
       setLoading(false);
     }

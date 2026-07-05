@@ -44,10 +44,10 @@ export function About() {
                 Bartending is more than just mixing liquids; it’s about curating an atmosphere. My journey began in high-end speakeasies, where I learned that a great cocktail tells a story.
               </p>
               <p>
-                I specialize in bringing that sophisticated, members-only club vibe to your private residence or venue. Whether it's a smoked Old Fashioned or a delicate gin botanical infusion, every glass is crafted with precision, passion, and a touch of theater.
+                I specialize in bringing that sophisticated, members-only club vibe to your private residence or venue. Whether it&apos;s a smoked Old Fashioned or a delicate gin botanical infusion, every glass is crafted with precision, passion, and a touch of theater.
               </p>
               <p>
-                When you hire me, you aren't just getting a bartender—you're getting a host who anticipates needs before they arise.
+                When you hire me, you aren&apos;t just getting a bartender—you&apos;re getting a host who anticipates needs before they arise.
               </p>
             </div>
             
@@ -64,4 +64,3 @@ export function About() {
     </section>
   );
 }
-

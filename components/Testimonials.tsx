@@ -45,7 +45,7 @@ export function Testimonials() {
                 {[...Array(5)].map((_, i) => <Star key={i} size={16} fill="currentColor" />)}
               </div>
               <p className="text-xl italic font-light text-muted-foreground mb-6 leading-relaxed">
-                "{t.quote}"
+                &ldquo;{t.quote}&rdquo;
               </p>
               <div>
                 <p className="font-display font-bold text-lg">{t.author}</p>
@@ -58,4 +58,3 @@ export function Testimonials() {
     </section>
   );
 }
-
